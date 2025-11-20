@@ -64,5 +64,4 @@ The generated text continues the original story exactly, which is expected given
 To run this notebook, you will need:
 
   * Python (tested with 3.x)
-  * PyTorch
   * Jupyter Notebook or JupyterLab
